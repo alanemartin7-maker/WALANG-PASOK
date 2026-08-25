@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAU | Walang Pasok</title>
+
+    <style>
+        :root {
+            --light-green: #dff3c4;
+            --leaf-green: #8fbc5a;
+            --deep-green: #315c35;
+            --rice-gold: #e8c766;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 1.5rem;
+            font-family: Arial, sans-serif;
+            color: var(--deep-green);
+            background: linear-gradient(135deg, var(--light-green), #b9df91);
+        }
+
+        .card {
+            position: relative;
+            width: min(100%, 520px);
+            padding: 3rem 2rem;
+            overflow: hidden;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            border: 4px solid var(--leaf-green);
+            border-radius: 24px;
+            box-shadow: 0 12px 30px rgba(49, 92, 53, 0.25);
+        }
+
+        .card::before {
+            content: "🌾";
+            position: absolute;
+            top: 0.5rem;
+            right: 1rem;
+            font-size: 3rem;
+            opacity: 0.7;
+        }
+
+        .card::after {
+            content: "🐃";
+            position: absolute;
+            bottom: 0.5rem;
+            left: 1rem;
+            font-size: 3rem;
+            opacity: 0.75;
+        }
+
+        .badge {
+            position: relative;
+            z-index: 1;
+            font-size: 2.2rem;
+        }
+
+        h1 {
+            position: relative;
+            z-index: 1;
+            margin: 1rem 0 0.25rem;
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            color: var(--deep-green);
+        }
+
+        h2 {
+            position: relative;
+            z-index: 1;
+            margin: 0;
+            font-size: 2rem;
+            color: var(--rice-gold);
+        }
+
+        p {
+            position: relative;
+            z-index: 1;
+            margin: 1.25rem auto 0;
+            max-width:  thirtyrem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <main class="card" role="main">
+        <div class="badge" aria-hidden="true">🎉 ❤️</div>
+        <h1>WALANG PASOK</h1>
+        <h2>TAU</h2>
+        <p>Walang klase ngayon. Magpahinga, mag-ingat, at abangan ang mga susunod na anunsyo.</p>
+    </main>
+</body>
+</html>
